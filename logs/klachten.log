@@ -1,0 +1,2 @@
+[2025-10-20T07:55:16.831080+00:00] klachten_logger.WARNING: Klantgegevens ontvangen maar verzenden mislukt {"naam":"Younes","email":"ybouchaaouat@gmail.com","klacht":"rgrrrr","tijd":"2025-10-20 07:55:16"} []
+[2025-10-20T07:55:28.778816+00:00] klachten_logger.WARNING: Klantgegevens ontvangen maar verzenden mislukt {"naam":"younes","email":"ybouchaaouat@gmail.com","klacht":"fregergerg","tijd":"2025-10-20 07:55:28"} []
